@@ -1,7 +1,7 @@
 Welcome to the 100Hours-Project wiki!
 white board session:
 
-![whiteboard mockup](![20220426_132912 - whiteboard discussion plan](https://user-images.githubusercontent.com/98938815/193909576-9bc09d70-f16a-456e-b97b-2bb335d25448.jpg))
+![whiteboard mockup](https://user-images.githubusercontent.com/98938815/193909576-9bc09d70-f16a-456e-b97b-2bb335d25448.jpg)
 
 
 Wireframe:
